@@ -1,11 +1,11 @@
-using Login25.Models;
-using Login25.ViewModels;
+using BasicProject.Models;
+using BasicProject.ViewModels;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Mvc;
 using static System.Runtime.InteropServices.JavaScript.JSType;
 
 
-namespace Login25.Controllers
+namespace BasicProject.Controllers
 {
     public class AccountController : Controller
     {

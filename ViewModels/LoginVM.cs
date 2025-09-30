@@ -1,5 +1,3 @@
-
-smBranch
 using System.ComponentModel.DataAnnotations;
 
 namespace BasicProject.ViewModels

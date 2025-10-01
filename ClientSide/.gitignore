@@ -1,0 +1,26 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.js
+/vs
+.vs
+# testing
+/coverage
+/webapplikasjon-2025-vår.snl
+
+# production
+/build
+
+# misc
+.DS_Store
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.webapplikasjon-2025-vår.snl
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*

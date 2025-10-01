@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BasicProject")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a776c4e709d792de524382f06e7a1473ab572b07")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+212ee1c9bbb6eb4b61dbc804d4a8a3ba17b47ad0")]
 [assembly: System.Reflection.AssemblyProductAttribute("BasicProject")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BasicProject")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -84,7 +84,7 @@ namespace BasicProject.Controllers
                 var user = await _userManager.FindByNameAsync(model.Email);
                 if (user == null)
                 {
-                    ModelState.TryAddModelError("", "Your Email is not exist");
+                    ModelState.TryAddModelError("", "Your Email does not exist");
                     return View(model);
                 }
                 else

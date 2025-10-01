@@ -1,6 +1,6 @@
 using System.ComponentModel.DataAnnotations;
 
-namespace BasicProject.Models
+namespace BasicProject.ViewModels
 {
     public class ChangePasswordVM
     {

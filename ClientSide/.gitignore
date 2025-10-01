@@ -4,9 +4,11 @@
 /node_modules
 /.pnp
 .pnp.js
-
+/vs
+.vs
 # testing
 /coverage
+/webapplikasjon-2025-vår.snl
 
 # production
 /build
@@ -17,6 +19,7 @@
 .env.development.local
 .env.test.local
 .env.production.local
+.webapplikasjon-2025-vår.snl
 
 npm-debug.log*
 yarn-debug.log*

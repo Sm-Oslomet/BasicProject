@@ -37,11 +37,20 @@
             <!-- Submit -->
             <button type="submit" class="btn btn-success w-100 py-2 fw-semibold">Register</button>
 
+            <!-- Login link -->
             <p class="text-center mt-3 mb-0">
                 Already have an account?
                 <a asp-controller="Account" asp-action="Login" class="text-decoration-none fw-semibold">Login</a>
             </p>
 
+            <!-- Forgot Password link -->
+            <p class="text-center mt-2 mb-0">
+                <a asp-controller="Account" asp-action="ForgotPassword" class="text-decoration-none text-danger small">
+                    Forgot Password?
+                </a>
+            </p>
+
+            <!-- Back link -->
             <div class="text-center mt-2">
                 <a asp-controller="Home" asp-action="Index" class="text-decoration-none text-secondary small">← Back</a>
             </div>

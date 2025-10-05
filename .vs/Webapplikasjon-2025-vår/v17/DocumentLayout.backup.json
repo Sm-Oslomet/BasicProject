@@ -3,56 +3,68 @@
   "WorkspaceRootPath": "C:\\Users\\alamt\\source\\repos\\Sm-Oslomet\\BasicProject\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{5DD8E299-FE80-3476-D6E6-113C95AC3F03}|BasicProject.csproj|c:\\users\\alamt\\source\\repos\\sm-oslomet\\basicproject\\views\\account\\changepassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{5DD8E299-FE80-3476-D6E6-113C95AC3F03}|BasicProject.csproj|solutionrelative:views\\account\\changepassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{5DD8E299-FE80-3476-D6E6-113C95AC3F03}|BasicProject.csproj|c:\\users\\alamt\\source\\repos\\sm-oslomet\\basicproject\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{5DD8E299-FE80-3476-D6E6-113C95AC3F03}|BasicProject.csproj|solutionrelative:controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5DD8E299-FE80-3476-D6E6-113C95AC3F03}|BasicProject.csproj|c:\\users\\alamt\\source\\repos\\sm-oslomet\\basicproject\\views\\account\\verifyemail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{5DD8E299-FE80-3476-D6E6-113C95AC3F03}|BasicProject.csproj|solutionrelative:views\\account\\verifyemail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5DD8E299-FE80-3476-D6E6-113C95AC3F03}|BasicProject.csproj|c:\\users\\alamt\\source\\repos\\sm-oslomet\\basicproject\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{5DD8E299-FE80-3476-D6E6-113C95AC3F03}|BasicProject.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5DD8E299-FE80-3476-D6E6-113C95AC3F03}|BasicProject.csproj|c:\\users\\alamt\\source\\repos\\sm-oslomet\\basicproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5DD8E299-FE80-3476-D6E6-113C95AC3F03}|BasicProject.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5DD8E299-FE80-3476-D6E6-113C95AC3F03}|BasicProject.csproj|c:\\users\\alamt\\source\\repos\\sm-oslomet\\basicproject\\data\\appdbcontext.cs||{8B382828-6202-11D1-8870-0000F87579D2}",
-      "RelativeMoniker": "D:0:0:{5DD8E299-FE80-3476-D6E6-113C95AC3F03}|BasicProject.csproj|solutionrelative:data\\appdbcontext.cs||{8B382828-6202-11D1-8870-0000F87579D2}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5DD8E299-FE80-3476-D6E6-113C95AC3F03}|BasicProject.csproj|c:\\users\\alamt\\source\\repos\\sm-oslomet\\basicproject\\viewmodels\\registervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5DD8E299-FE80-3476-D6E6-113C95AC3F03}|BasicProject.csproj|solutionrelative:viewmodels\\registervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5DD8E299-FE80-3476-D6E6-113C95AC3F03}|BasicProject.csproj|c:\\users\\alamt\\source\\repos\\sm-oslomet\\basicproject\\models\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5DD8E299-FE80-3476-D6E6-113C95AC3F03}|BasicProject.csproj|solutionrelative:models\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5DD8E299-FE80-3476-D6E6-113C95AC3F03}|BasicProject.csproj|c:\\users\\alamt\\source\\repos\\sm-oslomet\\basicproject\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{5DD8E299-FE80-3476-D6E6-113C95AC3F03}|BasicProject.csproj|solutionrelative:views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{5DD8E299-FE80-3476-D6E6-113C95AC3F03}|BasicProject.csproj|c:\\users\\alamt\\source\\repos\\sm-oslomet\\basicproject\\viewmodels\\changepasswordvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{5DD8E299-FE80-3476-D6E6-113C95AC3F03}|BasicProject.csproj|solutionrelative:viewmodels\\changepasswordvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5DD8E299-FE80-3476-D6E6-113C95AC3F03}|BasicProject.csproj|c:\\users\\alamt\\source\\repos\\sm-oslomet\\basicproject\\viewmodels\\loginvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5DD8E299-FE80-3476-D6E6-113C95AC3F03}|BasicProject.csproj|solutionrelative:viewmodels\\loginvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{5DD8E299-FE80-3476-D6E6-113C95AC3F03}|BasicProject.csproj|c:\\users\\alamt\\source\\repos\\sm-oslomet\\basicproject\\viewmodels\\verifyemailvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5DD8E299-FE80-3476-D6E6-113C95AC3F03}|BasicProject.csproj|solutionrelative:viewmodels\\verifyemailvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5DD8E299-FE80-3476-D6E6-113C95AC3F03}|BasicProject.csproj|c:\\users\\alamt\\source\\repos\\sm-oslomet\\basicproject\\views\\account\\resetpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5DD8E299-FE80-3476-D6E6-113C95AC3F03}|BasicProject.csproj|solutionrelative:views\\account\\resetpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5DD8E299-FE80-3476-D6E6-113C95AC3F03}|BasicProject.csproj|c:\\users\\alamt\\source\\repos\\sm-oslomet\\basicproject\\views\\account\\forgotpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5DD8E299-FE80-3476-D6E6-113C95AC3F03}|BasicProject.csproj|solutionrelative:views\\account\\forgotpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5DD8E299-FE80-3476-D6E6-113C95AC3F03}|BasicProject.csproj|c:\\users\\alamt\\source\\repos\\sm-oslomet\\basicproject\\views\\account\\forgotpasswordconfirmation.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5DD8E299-FE80-3476-D6E6-113C95AC3F03}|BasicProject.csproj|solutionrelative:views\\account\\forgotpasswordconfirmation.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5DD8E299-FE80-3476-D6E6-113C95AC3F03}|BasicProject.csproj|c:\\users\\alamt\\source\\repos\\sm-oslomet\\basicproject\\views\\account\\verifyemail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5DD8E299-FE80-3476-D6E6-113C95AC3F03}|BasicProject.csproj|solutionrelative:views\\account\\verifyemail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{5DD8E299-FE80-3476-D6E6-113C95AC3F03}|BasicProject.csproj|c:\\users\\alamt\\source\\repos\\sm-oslomet\\basicproject\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{5DD8E299-FE80-3476-D6E6-113C95AC3F03}|BasicProject.csproj|solutionrelative:views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5DD8E299-FE80-3476-D6E6-113C95AC3F03}|BasicProject.csproj|c:\\users\\alamt\\source\\repos\\sm-oslomet\\basicproject\\viewmodels\\verifyemailvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5DD8E299-FE80-3476-D6E6-113C95AC3F03}|BasicProject.csproj|solutionrelative:viewmodels\\verifyemailvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{5DD8E299-FE80-3476-D6E6-113C95AC3F03}|BasicProject.csproj|c:\\users\\alamt\\source\\repos\\sm-oslomet\\basicproject\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5DD8E299-FE80-3476-D6E6-113C95AC3F03}|BasicProject.csproj|solutionrelative:views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5DD8E299-FE80-3476-D6E6-113C95AC3F03}|BasicProject.csproj|c:\\users\\alamt\\source\\repos\\sm-oslomet\\basicproject\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5DD8E299-FE80-3476-D6E6-113C95AC3F03}|BasicProject.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5DD8E299-FE80-3476-D6E6-113C95AC3F03}|BasicProject.csproj|c:\\users\\alamt\\source\\repos\\sm-oslomet\\basicproject\\views\\shared\\_accountlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5DD8E299-FE80-3476-D6E6-113C95AC3F03}|BasicProject.csproj|solutionrelative:views\\shared\\_accountlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5DD8E299-FE80-3476-D6E6-113C95AC3F03}|BasicProject.csproj|c:\\users\\alamt\\source\\repos\\sm-oslomet\\basicproject\\viewmodels\\registervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5DD8E299-FE80-3476-D6E6-113C95AC3F03}|BasicProject.csproj|solutionrelative:viewmodels\\registervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5DD8E299-FE80-3476-D6E6-113C95AC3F03}|BasicProject.csproj|c:\\users\\alamt\\source\\repos\\sm-oslomet\\basicproject\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{5DD8E299-FE80-3476-D6E6-113C95AC3F03}|BasicProject.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5DD8E299-FE80-3476-D6E6-113C95AC3F03}|BasicProject.csproj|c:\\users\\alamt\\source\\repos\\sm-oslomet\\basicproject\\data\\appdbcontext.cs||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{5DD8E299-FE80-3476-D6E6-113C95AC3F03}|BasicProject.csproj|solutionrelative:data\\appdbcontext.cs||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5DD8E299-FE80-3476-D6E6-113C95AC3F03}|BasicProject.csproj|c:\\users\\alamt\\source\\repos\\sm-oslomet\\basicproject\\models\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5DD8E299-FE80-3476-D6E6-113C95AC3F03}|BasicProject.csproj|solutionrelative:models\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5DD8E299-FE80-3476-D6E6-113C95AC3F03}|BasicProject.csproj|c:\\users\\alamt\\source\\repos\\sm-oslomet\\basicproject\\viewmodels\\loginvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5DD8E299-FE80-3476-D6E6-113C95AC3F03}|BasicProject.csproj|solutionrelative:viewmodels\\loginvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{5DD8E299-FE80-3476-D6E6-113C95AC3F03}|BasicProject.csproj|c:\\users\\alamt\\source\\repos\\sm-oslomet\\basicproject\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
@@ -61,14 +73,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{5DD8E299-FE80-3476-D6E6-113C95AC3F03}|BasicProject.csproj|c:\\users\\alamt\\source\\repos\\sm-oslomet\\basicproject\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{5DD8E299-FE80-3476-D6E6-113C95AC3F03}|BasicProject.csproj|solutionrelative:views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5DD8E299-FE80-3476-D6E6-113C95AC3F03}|BasicProject.csproj|c:\\users\\alamt\\source\\repos\\sm-oslomet\\basicproject\\views\\shared\\_accountlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{5DD8E299-FE80-3476-D6E6-113C95AC3F03}|BasicProject.csproj|solutionrelative:views\\shared\\_accountlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5DD8E299-FE80-3476-D6E6-113C95AC3F03}|BasicProject.csproj|c:\\users\\alamt\\source\\repos\\sm-oslomet\\basicproject\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{5DD8E299-FE80-3476-D6E6-113C95AC3F03}|BasicProject.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     }
   ],
   "DocumentGroupContainers": [
@@ -81,68 +85,111 @@
           "SelectedChildIndex": 1,
           "Children": [
             {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "RegisterVM.cs",
-              "DocumentMoniker": "C:\\Users\\alamt\\source\\repos\\Sm-Oslomet\\BasicProject\\ViewModels\\RegisterVM.cs",
-              "RelativeDocumentMoniker": "ViewModels\\RegisterVM.cs",
-              "ToolTip": "C:\\Users\\alamt\\source\\repos\\Sm-Oslomet\\BasicProject\\ViewModels\\RegisterVM.cs",
-              "RelativeToolTip": "ViewModels\\RegisterVM.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-05T09:49:00.039Z",
-              "EditorCaption": ""
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "ChangePassword.cshtml",
-              "DocumentMoniker": "C:\\Users\\alamt\\source\\repos\\Sm-Oslomet\\BasicProject\\Views\\Account\\ChangePassword.cshtml",
-              "RelativeDocumentMoniker": "Views\\Account\\ChangePassword.cshtml",
-              "ToolTip": "C:\\Users\\alamt\\source\\repos\\Sm-Oslomet\\BasicProject\\Views\\Account\\ChangePassword.cshtml",
-              "RelativeToolTip": "Views\\Account\\ChangePassword.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAABXAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-05T10:41:28.655Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "AppDbContext.cs",
-              "DocumentMoniker": "C:\\Users\\alamt\\source\\repos\\Sm-Oslomet\\BasicProject\\Data\\AppDbContext.cs",
-              "RelativeDocumentMoniker": "Data\\AppDbContext.cs",
-              "ToolTip": "C:\\Users\\alamt\\source\\repos\\Sm-Oslomet\\BasicProject\\Data\\AppDbContext.cs",
-              "RelativeToolTip": "Data\\AppDbContext.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAoAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-04T10:54:58.074Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
               "Title": "AccountController.cs",
               "DocumentMoniker": "C:\\Users\\alamt\\source\\repos\\Sm-Oslomet\\BasicProject\\Controllers\\AccountController.cs",
               "RelativeDocumentMoniker": "Controllers\\AccountController.cs",
               "ToolTip": "C:\\Users\\alamt\\source\\repos\\Sm-Oslomet\\BasicProject\\Controllers\\AccountController.cs",
               "RelativeToolTip": "Controllers\\AccountController.cs",
-              "ViewState": "AgIAAI0AAAAAAAAAAAAgwDoAAAAqAAAAAAAAAA==",
+              "ViewState": "AgIAAHoAAAAAAAAAAAAgwI0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-04T20:01:25.005Z",
+              "WhenOpened": "2025-10-05T19:11:51.703Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ResetPassword.cshtml",
+              "DocumentMoniker": "C:\\Users\\alamt\\source\\repos\\Sm-Oslomet\\BasicProject\\Views\\Account\\ResetPassword.cshtml",
+              "RelativeDocumentMoniker": "Views\\Account\\ResetPassword.cshtml",
+              "ToolTip": "C:\\Users\\alamt\\source\\repos\\Sm-Oslomet\\BasicProject\\Views\\Account\\ResetPassword.cshtml",
+              "RelativeToolTip": "Views\\Account\\ResetPassword.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAACkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-05T21:18:58.154Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ChangePasswordVM.cs",
+              "DocumentMoniker": "C:\\Users\\alamt\\source\\repos\\Sm-Oslomet\\BasicProject\\ViewModels\\ChangePasswordVM.cs",
+              "RelativeDocumentMoniker": "ViewModels\\ChangePasswordVM.cs",
+              "ToolTip": "C:\\Users\\alamt\\source\\repos\\Sm-Oslomet\\BasicProject\\ViewModels\\ChangePasswordVM.cs",
+              "RelativeToolTip": "ViewModels\\ChangePasswordVM.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwA4AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T17:56:27.816Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "VerifyEmailVM.cs",
+              "DocumentMoniker": "C:\\Users\\alamt\\source\\repos\\Sm-Oslomet\\BasicProject\\ViewModels\\VerifyEmailVM.cs",
+              "RelativeDocumentMoniker": "ViewModels\\VerifyEmailVM.cs",
+              "ToolTip": "C:\\Users\\alamt\\source\\repos\\Sm-Oslomet\\BasicProject\\ViewModels\\VerifyEmailVM.cs",
+              "RelativeToolTip": "ViewModels\\VerifyEmailVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T21:28:59.867Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ForgotPassword.cshtml",
+              "DocumentMoniker": "C:\\Users\\alamt\\source\\repos\\Sm-Oslomet\\BasicProject\\Views\\Account\\ForgotPassword.cshtml",
+              "RelativeDocumentMoniker": "Views\\Account\\ForgotPassword.cshtml",
+              "ToolTip": "C:\\Users\\alamt\\source\\repos\\Sm-Oslomet\\BasicProject\\Views\\Account\\ForgotPassword.cshtml",
+              "RelativeToolTip": "Views\\Account\\ForgotPassword.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-05T19:49:22.233Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ForgotPasswordConfirmation.cshtml",
+              "DocumentMoniker": "C:\\Users\\alamt\\source\\repos\\Sm-Oslomet\\BasicProject\\Views\\Account\\ForgotPasswordConfirmation.cshtml",
+              "RelativeDocumentMoniker": "Views\\Account\\ForgotPasswordConfirmation.cshtml",
+              "ToolTip": "C:\\Users\\alamt\\source\\repos\\Sm-Oslomet\\BasicProject\\Views\\Account\\ForgotPasswordConfirmation.cshtml",
+              "RelativeToolTip": "Views\\Account\\ForgotPasswordConfirmation.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-05T21:12:48.761Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "VerifyEmail.cshtml",
+              "DocumentMoniker": "C:\\Users\\alamt\\source\\repos\\Sm-Oslomet\\BasicProject\\Views\\Account\\VerifyEmail.cshtml",
+              "RelativeDocumentMoniker": "Views\\Account\\VerifyEmail.cshtml",
+              "ToolTip": "C:\\Users\\alamt\\source\\repos\\Sm-Oslomet\\BasicProject\\Views\\Account\\VerifyEmail.cshtml",
+              "RelativeToolTip": "Views\\Account\\VerifyEmail.cshtml",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAkwCgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-05T10:24:07.733Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 7,
-              "Title": "Users.cs",
-              "DocumentMoniker": "C:\\Users\\alamt\\source\\repos\\Sm-Oslomet\\BasicProject\\Models\\Users.cs",
-              "RelativeDocumentMoniker": "Models\\Users.cs",
-              "ToolTip": "C:\\Users\\alamt\\source\\repos\\Sm-Oslomet\\BasicProject\\Models\\Users.cs",
-              "RelativeToolTip": "Models\\Users.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAqAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-05T10:55:36.471Z",
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\alamt\\source\\repos\\Sm-Oslomet\\BasicProject\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\alamt\\source\\repos\\Sm-Oslomet\\BasicProject\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAACkAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-04T21:16:56.649Z",
               "EditorCaption": ""
             },
             {
@@ -153,40 +200,76 @@
               "RelativeDocumentMoniker": "Views\\Account\\Register.cshtml",
               "ToolTip": "C:\\Users\\alamt\\source\\repos\\Sm-Oslomet\\BasicProject\\Views\\Account\\Register.cshtml",
               "RelativeToolTip": "Views\\Account\\Register.cshtml",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAAABIAAAAKAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD8AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2025-10-05T08:33:28.321Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "VerifyEmail.cshtml",
-              "DocumentMoniker": "C:\\Users\\alamt\\source\\repos\\Sm-Oslomet\\BasicProject\\Views\\Account\\VerifyEmail.cshtml",
-              "RelativeDocumentMoniker": "Views\\Account\\VerifyEmail.cshtml",
-              "ToolTip": "C:\\Users\\alamt\\source\\repos\\Sm-Oslomet\\BasicProject\\Views\\Account\\VerifyEmail.cshtml",
-              "RelativeToolTip": "Views\\Account\\VerifyEmail.cshtml",
-              "ViewState": "AgIAABIAAAAAAAAAAAAAAA4AAABaAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-05T10:24:07.733Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\alamt\\source\\repos\\Sm-Oslomet\\BasicProject\\Program.cs",
-              "RelativeDocumentMoniker": "Program.cs",
-              "ToolTip": "C:\\Users\\alamt\\source\\repos\\Sm-Oslomet\\BasicProject\\Program.cs",
-              "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAcAAAAAAAAAAAAcwBcAAAACAAAAAAAAAA==",
+              "DocumentIndex": 9,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\alamt\\source\\repos\\Sm-Oslomet\\BasicProject\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\alamt\\source\\repos\\Sm-Oslomet\\BasicProject\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-04T10:57:27.614Z",
+              "WhenOpened": "2025-10-05T19:48:06.345Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 10,
+              "Title": "_AccountLayout.cshtml",
+              "DocumentMoniker": "C:\\Users\\alamt\\source\\repos\\Sm-Oslomet\\BasicProject\\Views\\Shared\\_AccountLayout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_AccountLayout.cshtml",
+              "ToolTip": "C:\\Users\\alamt\\source\\repos\\Sm-Oslomet\\BasicProject\\Views\\Shared\\_AccountLayout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_AccountLayout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-04T18:50:28.733Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "RegisterVM.cs",
+              "DocumentMoniker": "C:\\Users\\alamt\\source\\repos\\Sm-Oslomet\\BasicProject\\ViewModels\\RegisterVM.cs",
+              "RelativeDocumentMoniker": "ViewModels\\RegisterVM.cs",
+              "ToolTip": "C:\\Users\\alamt\\source\\repos\\Sm-Oslomet\\BasicProject\\ViewModels\\RegisterVM.cs",
+              "RelativeToolTip": "ViewModels\\RegisterVM.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwBkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T09:49:00.039Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Users.cs",
+              "DocumentMoniker": "C:\\Users\\alamt\\source\\repos\\Sm-Oslomet\\BasicProject\\Models\\Users.cs",
+              "RelativeDocumentMoniker": "Models\\Users.cs",
+              "ToolTip": "C:\\Users\\alamt\\source\\repos\\Sm-Oslomet\\BasicProject\\Models\\Users.cs",
+              "RelativeToolTip": "Models\\Users.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T10:55:36.471Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\alamt\\source\\repos\\Sm-Oslomet\\BasicProject\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\alamt\\source\\repos\\Sm-Oslomet\\BasicProject\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T10:54:58.074Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
               "Title": "appsettings.json",
               "DocumentMoniker": "C:\\Users\\alamt\\source\\repos\\Sm-Oslomet\\BasicProject\\appsettings.json",
               "RelativeDocumentMoniker": "appsettings.json",
@@ -194,25 +277,11 @@
               "RelativeToolTip": "appsettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-10-04T11:16:46.126Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-04T11:16:46.126Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "ChangePasswordVM.cs",
-              "DocumentMoniker": "C:\\Users\\alamt\\source\\repos\\Sm-Oslomet\\BasicProject\\ViewModels\\ChangePasswordVM.cs",
-              "RelativeDocumentMoniker": "ViewModels\\ChangePasswordVM.cs",
-              "ToolTip": "C:\\Users\\alamt\\source\\repos\\Sm-Oslomet\\BasicProject\\ViewModels\\ChangePasswordVM.cs",
-              "RelativeToolTip": "ViewModels\\ChangePasswordVM.cs",
-              "ViewState": "AgIAAAIAAAAAAAAAAAAQwA0AAAASAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-04T17:56:27.816Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 15,
               "Title": "LoginVM.cs",
               "DocumentMoniker": "C:\\Users\\alamt\\source\\repos\\Sm-Oslomet\\BasicProject\\ViewModels\\LoginVM.cs",
               "RelativeDocumentMoniker": "ViewModels\\LoginVM.cs",
@@ -220,38 +289,11 @@
               "RelativeToolTip": "ViewModels\\LoginVM.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-05T09:39:37.799Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-05T09:39:37.799Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "VerifyEmailVM.cs",
-              "DocumentMoniker": "C:\\Users\\alamt\\source\\repos\\Sm-Oslomet\\BasicProject\\ViewModels\\VerifyEmailVM.cs",
-              "RelativeDocumentMoniker": "ViewModels\\VerifyEmailVM.cs",
-              "ToolTip": "C:\\Users\\alamt\\source\\repos\\Sm-Oslomet\\BasicProject\\ViewModels\\VerifyEmailVM.cs",
-              "RelativeToolTip": "ViewModels\\VerifyEmailVM.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-04T21:28:59.867Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "Login.cshtml",
-              "DocumentMoniker": "C:\\Users\\alamt\\source\\repos\\Sm-Oslomet\\BasicProject\\Views\\Account\\Login.cshtml",
-              "RelativeDocumentMoniker": "Views\\Account\\Login.cshtml",
-              "ToolTip": "C:\\Users\\alamt\\source\\repos\\Sm-Oslomet\\BasicProject\\Views\\Account\\Login.cshtml",
-              "RelativeToolTip": "Views\\Account\\Login.cshtml",
-              "ViewState": "AgIAACgAAAAAAAAAAAAQwEIAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-04T21:16:56.649Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 16,
               "Title": "_LoginPartial.cshtml",
               "DocumentMoniker": "C:\\Users\\alamt\\source\\repos\\Sm-Oslomet\\BasicProject\\Views\\Shared\\_LoginPartial.cshtml",
               "RelativeDocumentMoniker": "Views\\Shared\\_LoginPartial.cshtml",
@@ -259,12 +301,11 @@
               "RelativeToolTip": "Views\\Shared\\_LoginPartial.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-04T18:09:23.344Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-04T18:09:23.344Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 17,
               "Title": "_ValidationScriptsPartial.cshtml",
               "DocumentMoniker": "C:\\Users\\alamt\\source\\repos\\Sm-Oslomet\\BasicProject\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
               "RelativeDocumentMoniker": "Views\\Shared\\_ValidationScriptsPartial.cshtml",
@@ -272,34 +313,7 @@
               "RelativeToolTip": "Views\\Shared\\_ValidationScriptsPartial.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-04T21:14:44.456Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "_AccountLayout.cshtml",
-              "DocumentMoniker": "C:\\Users\\alamt\\source\\repos\\Sm-Oslomet\\BasicProject\\Views\\Shared\\_AccountLayout.cshtml",
-              "RelativeDocumentMoniker": "Views\\Shared\\_AccountLayout.cshtml",
-              "ToolTip": "C:\\Users\\alamt\\source\\repos\\Sm-Oslomet\\BasicProject\\Views\\Shared\\_AccountLayout.cshtml",
-              "RelativeToolTip": "Views\\Shared\\_AccountLayout.cshtml",
-              "ViewState": "AgIAABIAAAAAAAAAAAAAAAkAAAAHAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-04T18:50:28.733Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "_Layout.cshtml",
-              "DocumentMoniker": "C:\\Users\\alamt\\source\\repos\\Sm-Oslomet\\BasicProject\\Views\\Shared\\_Layout.cshtml",
-              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
-              "ToolTip": "C:\\Users\\alamt\\source\\repos\\Sm-Oslomet\\BasicProject\\Views\\Shared\\_Layout.cshtml",
-              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
-              "ViewState": "AgIAAEQAAAAAAAAAAAAQwDAAAAALAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-04T18:15:26.363Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-04T21:14:44.456Z"
             }
           ]
         }

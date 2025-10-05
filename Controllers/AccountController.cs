@@ -1,4 +1,5 @@
-﻿using BasicProject.ViewModels;
+﻿
+using BasicProject.ViewModels;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Mvc;
 using UsersApp.Models;
@@ -78,76 +79,65 @@ namespace UsersApp.Controllers
             return View(model);
         }
 
-        public IActionResult VerifyEmail()
+        
+        public IActionResult ForgotPassword()
         {
             return View();
         }
 
         [HttpPost]
-        public async Task<IActionResult> VerifyEmail(VerifyEmailVM model)
+        public async Task<IActionResult> ForgotPassword(ForgotPasswordVM model)
         {
             if (ModelState.IsValid)
             {
-                var user = await userManager.FindByNameAsync(model.Email);
-
-                if (user == null)
+                var user = await userManager.FindByEmailAsync(model.Email);
+                if (user != null)
                 {
-                    ModelState.AddModelError("", "Something is wrong!");
-                    return View(model);
+                    // Generate password reset token
+                    var token = await userManager.GeneratePasswordResetTokenAsync(user);
+
+                    // Create a link to reset password (you can send this link via email)
+                    var resetLink = Url.Action("ResetPassword", "Account", new { email = user.Email, token = token }, Request.Scheme);
+
+                    // For now, we can just display the link (later you can send via email)
+                    ViewBag.ResetLink = resetLink;
+                    return View("ForgotPasswordConfirmation");
                 }
                 else
                 {
-                    return RedirectToAction("ChangePassword", "Account", new { username = user.UserName });
+                    ModelState.AddModelError("", "Email not found");
                 }
             }
             return View(model);
         }
-
-        public IActionResult ChangePassword(string username)
+        // GET: /Account/VerifyEmail
+        public IActionResult VerifyEmail()
         {
-            if (string.IsNullOrEmpty(username))
-            {
-                return RedirectToAction("VerifyEmail", "Account");
-            }
-            return View(new ChangePasswordVM { Email = username });
+            return View();
         }
 
+        // POST: /Account/VerifyEmail
         [HttpPost]
-        public async Task<IActionResult> ChangePassword(ChangePasswordVM model)
+        [HttpPost]
+        public async Task<IActionResult> VerifyEmail(VerifyEmailVM model)
         {
-            if (ModelState.IsValid)
+            // Sjekk om modellen er gyldig
+            if (!ModelState.IsValid)
             {
-                var user = await userManager.FindByNameAsync(model.Email);
-                if (user != null)
-                {
-                    var result = await userManager.RemovePasswordAsync(user);
-                    if (result.Succeeded)
-                    {
-                        result = await userManager.AddPasswordAsync(user, model.NewPassword);
-                        return RedirectToAction("Login", "Account");
-                    }
-                    else
-                    {
-
-                        foreach (var error in result.Errors)
-                        {
-                            ModelState.AddModelError("", error.Description);
-                        }
-
-                        return View(model);
-                    }
-                }
-                else
-                {
-                    ModelState.AddModelError("", "Email not found!");
-                    return View(model);
-                }
-            }
-            else
-            {
-                ModelState.AddModelError("", "Something went wrong. try again.");
                 return View(model);
             }
+
+            // Finn brukeren basert på e-post
+            var user = await userManager.FindByEmailAsync(model.Email);
+
+            if (user == null)
+            {
+                ModelState.AddModelError("", "E-post ikke funnet.");
+                return View(model);
+            }
+
+            // Bruker finnes – send til ChangePassword
+            return RedirectToAction("Login", "Account", new { email = user.Email });
         }
 
         public async Task<IActionResult> Logout()

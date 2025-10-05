@@ -1,0 +1,10 @@
+# Visual Studio
+
+*.vsidx
+*.db
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+bin/
+obj/

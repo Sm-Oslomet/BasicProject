@@ -1,49 +1,53 @@
-using BasicProject.Models;
-using BasicProject.ViewModels;
+﻿using BasicProject.ViewModels;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Mvc;
+using UsersApp.Models;
+using UsersApp.ViewModels;
 using static System.Runtime.InteropServices.JavaScript.JSType;
 
-
-namespace BasicProject.Controllers
+namespace UsersApp.Controllers
 {
     public class AccountController : Controller
     {
-        private readonly SignInManager<Users> _signInManager;
-        private readonly UserManager<Users> _userManager;
+        private readonly SignInManager<Users> signInManager;
+        private readonly UserManager<Users> userManager;
 
         public AccountController(SignInManager<Users> signInManager, UserManager<Users> userManager)
         {
-            _signInManager = signInManager;
-            _userManager = userManager;
+            this.signInManager = signInManager;
+            this.userManager = userManager;
         }
 
         public IActionResult Login()
         {
             return View();
         }
+
         [HttpPost]
         public async Task<IActionResult> Login(LoginVM model)
         {
             if (ModelState.IsValid)
             {
-                var result = await _signInManager.PasswordSignInAsync(model.Email!, model.Password!, model.RememberMe, false);
+                var result = await signInManager.PasswordSignInAsync(model.Email, model.Password, model.RememberMe, false);
+
                 if (result.Succeeded)
                 {
                     return RedirectToAction("Index", "Home");
                 }
                 else
                 {
-                    ModelState.AddModelError("", "Email or password is incorrect");
+                    ModelState.AddModelError("", "Email or password is incorrect.");
                     return View(model);
                 }
             }
             return View(model);
         }
+
         public IActionResult Register()
         {
             return View();
         }
+
         [HttpPost]
         public async Task<IActionResult> Register(RegisterVM model)
         {
@@ -51,40 +55,44 @@ namespace BasicProject.Controllers
             {
                 Users users = new Users
                 {
-                    Fullname = model.Name,
                     Email = model.Email,
                     UserName = model.Email,
                 };
-                var res = await _userManager.CreateAsync(users, model.Password);
-                if (res.Succeeded)
+
+                var result = await userManager.CreateAsync(users, model.Password);
+
+                if (result.Succeeded)
                 {
                     return RedirectToAction("Login", "Account");
                 }
                 else
                 {
-                    foreach (var error in res.Errors)
+                    foreach (var error in result.Errors)
                     {
                         ModelState.AddModelError("", error.Description);
                     }
+
                     return View(model);
                 }
             }
             return View(model);
-
         }
+
         public IActionResult VerifyEmail()
         {
             return View();
         }
+
         [HttpPost]
         public async Task<IActionResult> VerifyEmail(VerifyEmailVM model)
         {
             if (ModelState.IsValid)
             {
-                var user = await _userManager.FindByNameAsync(model.Email);
+                var user = await userManager.FindByNameAsync(model.Email);
+
                 if (user == null)
                 {
-                    ModelState.TryAddModelError("", "Your Email is not exist");
+                    ModelState.AddModelError("", "Something is wrong!");
                     return View(model);
                 }
                 else
@@ -94,54 +102,57 @@ namespace BasicProject.Controllers
             }
             return View(model);
         }
-       
+
         public IActionResult ChangePassword(string username)
         {
             if (string.IsNullOrEmpty(username))
             {
                 return RedirectToAction("VerifyEmail", "Account");
             }
-            return View(new ChangePasswordVM { Email = username});
+            return View(new ChangePasswordVM { Email = username });
         }
+
         [HttpPost]
-        public async Task<ActionResult> ChangePassword(ChangePasswordVM model)
+        public async Task<IActionResult> ChangePassword(ChangePasswordVM model)
         {
             if (ModelState.IsValid)
             {
-                var user = await _userManager.FindByNameAsync(model.Email);
+                var user = await userManager.FindByNameAsync(model.Email);
                 if (user != null)
                 {
-                    var res = await _userManager.RemovePasswordAsync(user);
-                    if (res.Succeeded)
+                    var result = await userManager.RemovePasswordAsync(user);
+                    if (result.Succeeded)
                     {
-                        res = await _userManager.AddPasswordAsync(user, model.NewPassword);
+                        result = await userManager.AddPasswordAsync(user, model.NewPassword);
                         return RedirectToAction("Login", "Account");
                     }
                     else
                     {
-                        foreach (var error in res.Errors)
+
+                        foreach (var error in result.Errors)
                         {
                             ModelState.AddModelError("", error.Description);
                         }
+
                         return View(model);
                     }
                 }
                 else
                 {
-                    ModelState.AddModelError("", "Your Email is not exist");
+                    ModelState.AddModelError("", "Email not found!");
                     return View(model);
                 }
             }
-            else 
+            else
             {
-                ModelState.AddModelError("", "Somethin wrong, try again!");
+                ModelState.AddModelError("", "Something went wrong. try again.");
                 return View(model);
             }
-
         }
+
         public async Task<IActionResult> Logout()
         {
-            await _signInManager.SignOutAsync();
+            await signInManager.SignOutAsync();
             return RedirectToAction("Index", "Home");
         }
     }
